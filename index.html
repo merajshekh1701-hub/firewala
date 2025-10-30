@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>FireWala | Secure Your Network</title>
+  <title>FireWala | Next-Gen Network Security</title>
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
@@ -19,17 +19,53 @@
       50% { background-position: 100% 50%; }
       100% { background-position: 0% 50%; }
     }
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 25px 60px;
+      background: rgba(255,255,255,0.05);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    nav img {
+      height: 45px;
+      filter: drop-shadow(0 0 6px rgba(255,255,255,0.4));
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+    nav ul li a {
+      color: #cbd5e1;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+    nav ul li a:hover {
+      color: #f97316;
+    }
     header {
       text-align: center;
       padding: 100px 20px 60px;
       animation: fadeIn 1.5s ease forwards;
     }
     header h1 {
-      font-size: 3rem;
+      font-size: 3.2rem;
       font-weight: 700;
       color: #f97316;
       text-shadow: 0 0 15px rgba(249,115,22,0.6);
       animation: float 3s ease-in-out infinite;
+    }
+    header h2 {
+      font-size: 1.4rem;
+      color: #e2e8f0;
+      margin-top: 12px;
+      letter-spacing: 1px;
     }
     @keyframes float {
       0%, 100% { transform: translateY(0); }
@@ -37,7 +73,7 @@
     }
     header p {
       max-width: 650px;
-      margin: 20px auto;
+      margin: 25px auto;
       color: #cbd5e1;
       font-size: 1.1rem;
     }
@@ -125,22 +161,35 @@
       color: #94a3b8;
       font-size: 0.9rem;
       border-top: 1px solid rgba(255,255,255,0.1);
+      margin-top: 60px;
     }
     @keyframes fadeIn {
       from { opacity: 0; transform: translateY(20px); }
       to { opacity: 1; transform: translateY(0); }
     }
     @media(max-width:768px) {
-      header h1 { font-size: 2.2rem; }
+      nav { padding: 20px 25px; flex-direction: column; }
+      header h1 { font-size: 2.3rem; }
       section { padding: 60px 15px; }
     }
   </style>
 </head>
 <body>
 
+  <nav>
+    <!-- 🔥 Replace this with your real logo -->
+    <img src="https://upload.wikimedia.org/wikipedia/commons/3/3a/Fire_icon.svg" alt="FireWala Logo">
+    <ul>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#contact">Demo</a></li>
+      <li><a href="#about">About</a></li>
+    </ul>
+  </nav>
+
   <header>
-    <h1>Secure Your World with <span style="color:#fff;">FireWala</span></h1>
-    <p>Next-Gen Firewall for Smart Homes & Businesses. Stop threats, control devices, and safeguard your network — effortlessly.</p>
+    <h1>FireWala Security</h1>
+    <h2>Next-Gen Firewall for Smart Homes & Businesses</h2>
+    <p>Protect your digital world with FireWala’s intelligent network firewall. Stop online threats, control device access, and safeguard your home & business 24/7.</p>
     <a href="#contact" class="btn-primary">Get a Free Demo</a>
   </header>
 
@@ -149,22 +198,22 @@
     <div class="features">
       <div class="card">
         <h3>🛡️ Advanced Protection</h3>
-        <p>Block malicious sites and intrusions instantly with AI-powered security.</p>
+        <p>Blocks malicious sites and intrusions instantly using AI-powered defense technology.</p>
       </div>
       <div class="card">
-        <h3>⚙️ Simple Setup</h3>
-        <p>Plug, connect, and protect — FireWala works in minutes with no IT experience.</p>
+        <h3>⚙️ Easy Setup</h3>
+        <p>Plug and play firewall — no IT knowledge required. Protect your network in minutes.</p>
       </div>
       <div class="card">
-        <h3>📱 Smart Monitoring</h3>
-        <p>Control and monitor devices anywhere, anytime through the FireWala app.</p>
+        <h3>📱 Smart Control</h3>
+        <p>Manage your network remotely with FireWala’s intuitive mobile and web dashboards.</p>
       </div>
     </div>
   </section>
 
   <section id="contact" class="form-section">
-    <h2>Request Your Free Demo</h2>
-    <p>Fill the form below — our team will contact you within 24 hours.</p>
+    <h2>Request a Free Demo</h2>
+    <p>Fill the form below — our team will get back to you within 24 hours.</p>
     <form action="https://formsubmit.co/YOUR_EMAIL_HERE" method="POST">
       <input type="hidden" name="_next" value="https://thefirewala.com/thankyou.html">
       <input type="text" name="name" placeholder="Your Name" required>
@@ -180,7 +229,7 @@
   </footer>
 
   <script>
-    // Scroll animation for sections
+    // Smooth section reveal animation
     const sections = document.querySelectorAll('section');
     const reveal = () => {
       sections.forEach(sec => {
